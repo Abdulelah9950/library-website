@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=search" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=search" />
+    <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="css/dropdown.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us Page - Yanbu Industrial College Library</title>
+    <link rel="stylesheet" href="css/header.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> <!-- Include jQuery -->
+    <script src="js/dropdown.js"></script>
+    <style>
+         /* Make the search bars translucent gray and clearly visible on the index page */
+        #header-search,
+        #body-search,
+        .search-container input,
+        .search-container1 input {
+            /* translucent gray so input stands out on bright/dark hero */
+            background: rgba(96, 96, 96, 0.28);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            color: #ffffff; /* readable text on the gray background */
+            padding: 10px 16px; /* taller clickable area */
+            height: 44px; /* consistent height */
+            line-height: 22px;
+            font-size: 16px;
+            border-radius: 8px;
+            backdrop-filter: blur(6px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+            outline: none;
+        }
+        #header-search:focus,
+        #body-search:focus,
+        .search-container input:focus,
+        .search-container1 input:focus {
+            border-color: rgba(255, 218, 68, 0.95); /* light accent on focus */
+            box-shadow: 0 6px 18px rgba(0,0,0,0.45);
+        }
+        #header-search::placeholder,
+        #body-search::placeholder {
+            color: rgba(255,255,255,0.85);
+        }
+        /* ensure the search button aligns nicely with the taller input */
+        .search-container .btn,
+        .search-container1 .btn {
+            margin-left: 8px;
+            color: #ffffff;
+            background: transparent;
+            vertical-align: middle;
+            height: 44px;
+            line-height: 44px;
+            padding: 0 10px;
+        }
+    </style>
+    <script>
+        function searchBooks(query) {
+            if (query) {
+                window.location.href = "books.php?query=" + encodeURIComponent(query);
+            } else {
+                alert("Please enter a BOOK NAME.");
+            }
+        }
+    </script>
+</head>
+<body>
+   
+    <header>
+        <div id="logo-container">
+            <a href="index.html"><img src="css/img/OkhX2O-j_400x400.jpg" alt="Library Logo" class="logo"></a>
+        </div>
+        <div class="header-text">
+            <h1>Yanbu Industrial College Library</h1>
+            <span>Your Resource for Learning and Development</span>
+        </div>
+        <nav class="container gray highlightTextIn">
+            <a href="index.html">HOME</a>
+            <a href="https://forms.office.com/pages/responsepage.aspx?id=o5CmdboGAEyL2B8KfgzSoOGNGNQRJOVOsBl5x_A2kqhUMDlaREFCRkFVREo1RDlLTjMxOVJYMTRGTi4u">Room Reservation</a>
+            <a href="books.php">BOOKS</a>
+            <a href="about.html">ABOUT</a>
+            <a href="contact.html">CONTACT</a>
+            <span id="welcome-message" style="position: relative;"></span>
+            <a href="LOGIN.php" id="login-link">LOGIN</a>
+            <a href="javascript:void(0);" id="logout-link" style="display:none;" onclick="logout()">LOGOUT</a>
+        </nav>
+        <div class="search-container">
+            <input type="search" placeholder="Search..." name="search" id="header-search">
+            <button id="header-search-button" class="btn" type="button" onclick="searchBooks(document.getElementById('header-search').value)">
+                <span class="material-symbols-outlined">search</span>
+            </button>
+        </div>
+    </header>
+
+    <section class="color">
+        <section class="introduction-section">
+            <h1> Who are we? </h1>
+            <p> We are the dedicated team behind the Yanbu Industrial College Library. Our mission is to support the academic and personal growth of our students through a rich collection of resources and a welcoming environment. We believe in the power of knowledge and strive to make it accessible to all. </p>
+        </section>
+
+        <section class="location-section">
+            <h1> Where are we located? </h1>
+            <p> The Yanbu Industrial College Library is located within the Yanbu Industrial College campus. Our library serves as a hub of learning and research for students and faculty alike. Its central location enhances accessibility and encourages frequent visits. </p>
+        </section>
+
+        <section class="questions-section">
+            <h1> More About Us </h1>
+            <h2> What resources do we offer?</h2>
+            <p> Our library houses a diverse collection of books, journals, and digital resources across various fields of study, including engineering, technology, business, and more. We also provide access to online databases and e-books to expand our students' knowledge base.</p>
+            <h2> What are our core values? </h2>
+            <p> We are committed to fostering an inclusive and supportive learning environment. Our core values include promoting academic integrity, empowering students with the skills to navigate information, and encouraging a lifelong love of reading and learning.</p>
+            <h2> How do we support student success? </h2>
+            <p> Our librarians offer workshops, individual consultations, and resources designed to support students in their academic journey. We also maintain a quiet reading space and collaborative study areas to cater to different learning preferences.</p>
+        </section>
+    </section>
+
+    <footer class="content-footer">
+        <p> Connect with us: </p>
+        <ul class="social">
+            <li> <a href="https://twitter.com/YICLibrary"> Twitter </a> </li>
+            <li> <a href="https://www.facebook.com/YICLibrary"> Facebook </a> </li>
+            <li> <a href="https://www.linkedin.com/school/yanbu-industrial-college/"> LinkedIn </a> </li>
+        </ul>
+    </footer>
+
+    <script>
+        $(document).ready(function () {
+            // Search bar functionality
+            $('#search-bar').on('keypress', function (e) {
+                if (e.which === 13) { // Check if the Enter key is pressed
+                    const query = $(this).val(); // Get the text from the search bar
+                    if (query) {
+                        // Redirect to books.php with the search query
+                        window.location.href = `books.php?query=${encodeURIComponent(query)}`; 
+                    }
+                }
+            });
+        });
+
+        // Logout function
+        function logout() {
+            window.location.href = 'logout.php'; // Redirect to logout.php
+        }
+    </script>
+</body>
+</html>

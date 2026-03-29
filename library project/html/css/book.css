@@ -1,0 +1,118 @@
+body {
+    padding-bottom: 3em;
+    background-color: #f0eeee; /* Background color */
+}
+
+.filter-list {
+    text-align: center;
+    padding: 3rem 0;
+    text-transform: uppercase;
+    width: 100%;
+}
+
+.filter-list h3 {
+    display: block;
+    color: #252525; /* Heading color */
+}
+
+.btn {
+    cursor: pointer;
+    text-transform: uppercase;
+    padding: 0.5rem 1.5rem;
+    background: transparent;
+    border: none;
+    color: #252525; /* Button text color */
+}
+
+.btn.active {
+    background: #2e7ab5;
+    color: #fff;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap; /* Allow wrapping */
+    margin: -0.5em; /* Compensation for product margin */
+}
+
+.col-xl-4, .col-lg-4, .col-md-6, .col-sm-6, .col-12 {
+    padding: 0.5em; /* Padding adjustment */
+    box-sizing: border-box; /* Include padding in width */
+    width: 25%; /* 4 columns per row */
+}
+
+.product {
+    transition: transform 0.3s;
+    border: 1px solid #ddd; /* Optional border */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Shadow for depth */
+    background-color: #fff; /* White background */
+    color: #252525; /* Product text color */
+}
+
+.product:hover {
+    transform: scale(1.05); /* Scale effect on hover */
+    z-index: 5;
+}
+
+.product img {
+    width: 100%; /* Make image responsive */
+    height: 500px; /* Fixed height set to 500px */
+    object-fit: cover; /* Maintain aspect ratio and fill */
+}
+
+.info,
+.links {
+    display: flex;
+    flex-direction: column; /* Stack info and links */
+    padding: 0.5em 1em;
+    background: #fff; /* Info section background */
+    border-bottom: 2px solid #2d7bb5; /* Bottom border */
+}
+
+.info .name {
+    font-size: 1.3em;
+    color: #2d7bb5; /* Book name color */
+}
+
+.info .price {
+    font-size: 1.5em;
+    font-weight: 600;
+    color: #75b546; /* Price color */
+}
+
+.original-price {
+    color: #f54336;
+    text-decoration: line-through;
+    font-size: 0.7em; /* Original price smaller */
+}
+
+.links {
+    justify-content: center; /* Centered alignment for links */
+}
+
+.more,
+.add-to {
+    text-align: center;
+    text-transform: uppercase;
+    color: #fff; /* Button text color */
+    padding: 0.5em;
+    width: 100%; /* Full width buttons */
+    margin-top: 0.5em; /* Space between */
+    border-radius: 5px; /* Rounded corners */
+}
+
+.more {
+    background-color: #2e7ab5; /* More button background */
+}
+
+.more:hover,
+.add-to:hover {
+    opacity: 0.9; /* Hover effect */
+}
+
+.add-to {
+    background-color: #75b545; /* Add to borrow button color */
+    font-weight: 600;
+    margin-top: 0.5em; /* Space for add-to button */
+}
+

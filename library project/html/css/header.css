@@ -1,0 +1,260 @@
+@import url('https://fonts.googleapis.com/css?family=Raleway');
+@import url('https://fonts.googleapis.com/css?family=Inconsolata:700');
+/* Material Symbols (single source of truth for the icon used in the header) */
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h4 {
+    font-family: 'Roboto', sans-serif, 'arial';
+}
+h2 {
+    font-family: 'Poppins', sans-serif, 'arial';
+}
+html, body {
+    width: 100%;
+    height: 100%;
+    background: #f0eeee;
+    font-family: 'Source Sans Pro', sans-serif;
+    font-weight: 300;
+    color: #FFF;
+}
+
+/* Header - modern, transparent layout */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.8rem 1.25rem;
+    background: rgba(255,255,255,0); /* fully transparent */
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px); /* subtle blur for readability */
+}
+
+#logo-container {
+    margin-right: 20px; 
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #FFF;
+}
+
+.header-text {
+    flex: 1; 
+    color: #FFF; 
+}
+
+header h1 {
+    color: #000000; /* black title across pages */
+    font-size: 20px;
+    margin: 0;
+}
+
+header span {
+    color: #333333; /* darker subtitle */
+    display: block;
+    font-size: 12px;
+}
+
+nav.container {
+    flex: 1;
+    display: flex;
+    justify-content: space-around; /* Adjusts spacing between nav links */
+}
+
+nav a {
+    color: #000000 !important;
+    text-decoration: none;
+    padding: 8px 14px;
+    transition: color 0.18s ease, background-color 0.18s ease;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+/* Hover/focus: show the old header color as background for clear affordance */
+nav a:hover,
+nav a:focus {
+    color: #FFDA44;
+    background-color: #231696;
+}
+
+nav a:focus {
+    outline: 2px solid rgba(255,218,68,0.18);
+}
+
+.search-container {
+    position: relative;
+}
+
+/* ensure welcome message (dropdown) text uses black on normal pages */
+#welcome-message {
+    color: #000000 !important;
+}
+
+.search-container input {
+    /* Make search inputs translucent gray, taller, and visible on hero images */
+    font-family: 'Inconsolata', monospace;
+    width: 220px;
+    height: 44px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.12);
+    padding: 0 14px;
+    padding-left: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+    background: rgba(96,96,96,0.28);
+    color: #ffffff;
+    backdrop-filter: blur(6px);
+}
+
+/* Normalize Material Symbols appearance so the icon looks identical across pages */
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    font-family: 'Material Symbols Outlined';
+    font-size: 20px; /* consistent icon size */
+    line-height: 44px; /* vertically center in the 44px search button */
+    vertical-align: middle;
+    color: inherit; /* inherit color from parent so it matches text color */
+}
+
+input,
+textarea {
+    padding: 30px;
+    border: 0;
+    width: 100%;
+    font-size: 1rem;
+    background-color: #2d2d2d;
+    color: white;
+    border-radius: 4px;
+}
+
+/* Ensure any search inputs also get the taller/translucent style when using the type selector */
+input[type="search"] {
+    background: rgba(96,96,96,0.28);
+    border: 1px solid rgba(255,255,255,0.12);
+    color: #ffffff;
+    height: 44px;
+    padding: 0 14px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+    backdrop-filter: blur(6px);
+}
+
+
+
+.content-footer {
+    margin: 100px 0;
+    padding: 20px 0;
+    text-align: center;
+    text-decoration: none;
+    background: #231696;
+    /* Background color */
+}
+
+.social > li {
+    display: inline-block; /* Makes social media links inline */
+    margin: 0 5px; /* Adds spacing between each item */
+}
+
+a {
+    font-weight: bold; /* Makes link text bold */
+    text-decoration: none; /* Removes underline from links */
+    color: black; /* Link text color */
+}
+
+
+         /* Make the search bars translucent gray and clearly visible on the index page */
+        #header-search,
+        #body-search,
+        .search-container input,
+        .search-container1 input {
+            /* translucent gray so input stands out on bright/dark hero */
+            background: rgba(96, 96, 96, 0.28);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            color: #ffffff; /* readable text on the gray background */
+            padding: 10px 16px; /* taller clickable area */
+            height: 44px; /* consistent height */
+            line-height: 22px;
+            font-size: 16px;
+            border-radius: 8px;
+            backdrop-filter: blur(6px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+            outline: none;
+        }
+        #header-search:focus,
+        #body-search:focus,
+        .search-container input:focus,
+        .search-container1 input:focus {
+            border-color: rgba(255, 218, 68, 0.95); /* light accent on focus */
+            box-shadow: 0 6px 18px rgba(0,0,0,0.45);
+        }
+        #header-search::placeholder,
+        #body-search::placeholder {
+            color: rgba(255,255,255,0.85);
+        }
+        /* ensure the search button aligns nicely with the taller input */
+        .search-container .btn,
+        .search-container1 .btn {
+            margin-left: 8px;
+            /* Force black icon and no visible button border across all pages */
+            color: #000 !important;
+            background: transparent !important;
+            border: none !important;
+            box-shadow: none !important;
+            vertical-align: middle;
+            height: 44px;
+            line-height: 44px;
+            padding: 0 10px;
+            outline: none; /* remove focus outline on the button itself */
+        }
+
+        /* Ensure the material icon inside the button is black and centered */
+        .search-container .btn .material-symbols-outlined,
+        .search-container1 .btn .material-symbols-outlined {
+            color: #000 !important;
+            font-size: 20px;
+            line-height: 44px;
+            vertical-align: middle;
+        }
+
+        /* When on the index page we want the header to visually connect with the hero image
+           Make the header overlay the top of the page and use black text so it reads over the image */
+        body.hero-page header {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: transparent;
+            -webkit-backdrop-filter: none;
+            backdrop-filter: none;
+            padding-top: 1rem;
+            padding-bottom: 0.6rem;
+        }
+
+        body.hero-page header h1,
+        body.hero-page header span,
+        body.hero-page nav.container a,
+        body.hero-page #welcome-message {
+            color: #000000 !important; /* switch header text and nav to black on the hero page */
+        }
+
+        /* make search input text and placeholder black on the hero page */
+        body.hero-page .search-container input,
+        body.hero-page .search-container1 input,
+        body.hero-page input[type="search"] {
+            color: #000000;
+            background: rgba(255,255,255,0.6); /* translucent light background to read text */
+            border: 1px solid rgba(0,0,0,0.08);
+        }
+
+        body.hero-page .search-container input::placeholder,
+        body.hero-page .search-container1 input::placeholder {
+            color: rgba(0,0,0,0.6);
+        }

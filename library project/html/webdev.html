@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/product.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=search" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=search" />
+    <link rel="stylesheet" href="css/dropdown.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/dropdown.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/header.css">
+    <title>YIC Library - Web Development Basics</title>
+</head>
+<body>
+    
+    <header>
+        <div id="logo-container">
+            <a href="index.html"><img src="css/img/OkhX2O-j_400x400.jpg" alt="Library Logo" class="logo"></a>
+        </div>
+        <div class="header-text">
+            <h1>Yanbu Industrial College Library</h1>
+            <span>Your Resource for Learning and Development</span>
+        </div>
+        <nav class="container gray highlightTextIn">
+            <a href="index.html">HOME</a>
+            <a href="https://forms.office.com/pages/responsepage.aspx?id=o5CmdboGAEyL2B8KfgzSoOGNGNQRJOVOsBl5x_A2kqhUMDlaREFCRkFVREo1RDlLTjMxOVJYMTRGTi4u">Room Reservation</a>
+            <a href="books.php">BOOKS</a>
+            <a href="about.html">ABOUT</a>
+            <a href="contact.html">CONTACT</a>
+            <span id="welcome-message" style="position: relative;"></span>
+            <a href="LOGIN.php" id="login-link">LOGIN</a>
+            <a href="javascript:void(0);" id="logout-link" style="display:none;" onclick="logout()">LOGOUT</a>
+        </nav>
+        <div class="search-container">
+            <input type="search" placeholder="Search..." name="search" id="header-search">
+            <button id="header-search-button" class="btn" type="button" onclick="searchBooks(document.getElementById('header-search').value)">
+                <span class="material-symbols-outlined">search</span>
+            </button>
+        </div>
+    </header>
+    <script>
+        function searchBooks(query) {
+            if (query) {
+                window.location.href = "books.php?query=" + encodeURIComponent(query);
+            } else {
+                alert("Please enter a BOOK NAME.");
+            }
+        }
+    </script>
+    
+    <main class="page-wrapper">
+        <section class="product-wrapper">
+            <aside class="product-img-wrapper">
+                <img id="mainImage" src="css/img/webdev.jpg" alt="Web Development Book Cover">
+                <div class="thumbnails">
+                    <img class="thumbnail" src="css/img/webdev.jpg" alt="Web Development Book Cover">
+                    <img class="thumbnail" src="css/img/web.jpg" alt="Web Development Book Preview">
+                </div>
+            </aside>
+            <article style="color: black;" class="product-img-wrapper">
+                <div class="eyelid">
+                    Now Available
+                </div>
+    
+                <div class="product-heading">
+                    <h3>Web Development Basics</h3>
+                </div>
+    
+                <div class="tags">
+                    Web Development, Education, Programming
+                </div>
+    
+                <h5>Synopsis</h5>
+                <p>
+                    "Web Development Basics" introduces the key concepts and technologies essential for creating modern websites. Covering HTML, CSS, and JavaScript, this book equips you with the foundational knowledge needed to build responsive and visually appealing web pages. Engage with practical examples and exercises to solidify your understanding, and unlock the potential for creativity and innovation in web design.
+                    <br><br>
+                    Author: Alex Johnson
+                    <br>
+                    Published: 2023
+                    <br>
+                    ISBN: 978-1-234-56789-2
+                </p>
+    
+                <div class="ticket-sales-container">
+                    <div>
+                        <label for="ticket-quantity">Quantity:</label>
+                        <select id="ticket-quantity" name="ticket-quantity">
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                            <option value="6">6</option>
+                            <option value="7">7</option>
+                            <option value="8">8</option>
+                        </select>
+                    </div>
+                    <button class="btn" id="add-to-cart" data-available="true">Borrow</button> <!-- Assume the book is available -->
+                </div>
+            </article>
+        </section>
+    </main>
+    
+    <dialog>
+        <img width="200px" src="https://i.ibb.co/B2S9rkV/on-no.png">
+        <h3 id="error-message"></h3>
+        <button class="btn" autofocus>Close</button>
+    </dialog>
+    <footer class="content-footer">
+        <p> Connect with us: </p>
+        <ul class="social">
+            <li> <a href="https://twitter.com/YICLibrary"> Twitter </a> </li>
+            <li> <a href="https://www.facebook.com/YICLibrary"> Facebook </a> </li>
+            <li> <a href="https://www.linkedin.com/school/yanbu-industrial-college/"> LinkedIn </a> </li>
+        </ul>
+    </footer>
+    
+</body>
+</html>
+<script>
+document.querySelectorAll(".thumbnail").forEach((item) => {
+    item.addEventListener("click", function (event) {
+        document.querySelectorAll(".thumbnail").forEach((thumb) => {
+            thumb.classList.remove("active");
+        });
+
+        this.classList.add("active");
+
+        document.getElementById("mainImage").src = this.src;
+    });
+});
+
+// Book availability
+const isAvailable = document.querySelector("#add-to-cart").dataset.available === "true";
+
+const dialog = document.querySelector("dialog");
+const showButton = document.querySelector("#add-to-cart");
+const errorMessage = document.querySelector("#error-message");
+const closeButton = document.querySelector("dialog button");
+
+showButton.addEventListener("click", () => {
+    if (isAvailable) {
+        // If available, show a confirmation message
+        const quantity = document.getElementById("ticket-quantity").value;
+        alert(`You have successfully borrowed ${quantity} copy(ies) of Web Development Basics!`);
+    } else {
+        // If not available, show an error message
+        document.body.classList.add("body-no-scroll");
+        document.body.style.setProperty(
+            "--scrollbar-width",
+            window.innerWidth - document.documentElement.clientWidth + "px"
+        );
+        errorMessage.textContent = "Sorry! This book is currently unavailable for borrowing.";
+        dialog.showModal();
+    }
+});
+
+// Close dialog on button click
+closeButton.addEventListener("click", () => {
+    document.body.classList.remove("body-no-scroll");
+    dialog.close();
+});
+</script>

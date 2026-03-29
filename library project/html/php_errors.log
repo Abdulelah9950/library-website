@@ -1,0 +1,84 @@
+[26-Mar-2025 07:55:48 Europe/Berlin] PHP Warning:  Undefined array key "csrf_token" in D:\xamp\htdocs\library project\html\connect.php on line 35
+[26-Mar-2025 07:55:48 Europe/Berlin] Form processing error: Invalid CSRF token.
+[26-Mar-2025 07:55:50 Europe/Berlin] PHP Warning:  Undefined array key "csrf_token" in D:\xamp\htdocs\library project\html\connect.php on line 35
+[26-Mar-2025 07:55:50 Europe/Berlin] Form processing error: Invalid CSRF token.
+[26-Mar-2025 07:56:04 Europe/Berlin] PHP Warning:  Undefined array key "csrf_token" in D:\xamp\htdocs\library project\html\connect.php on line 35
+[26-Mar-2025 07:56:04 Europe/Berlin] Form processing error: Invalid CSRF token.
+[26-Mar-2025 07:56:27 Europe/Berlin] Form processing error: Invalid username or password.
+[26-Mar-2025 07:56:29 Europe/Berlin] Form processing error: Invalid username or password.
+[26-Mar-2025 07:57:55 Europe/Berlin] PHP Warning:  Undefined array key "csrf_token" in D:\xamp\htdocs\library project\html\connect.php on line 36
+[26-Mar-2025 07:57:55 Europe/Berlin] Form processing error: Invalid CSRF token.
+[26-Mar-2025 07:58:07 Europe/Berlin] PHP Warning:  Undefined array key "csrf_token" in D:\xamp\htdocs\library project\html\connect.php on line 36
+[26-Mar-2025 07:58:07 Europe/Berlin] Form processing error: Invalid CSRF token.
+[26-Mar-2025 08:11:08 Europe/Berlin] PHP Warning:  Undefined array key "form_type" in D:\xamp\htdocs\library project\html\connect.php on line 80
+[26-Mar-2025 08:11:50 Europe/Berlin] PHP Warning:  Undefined array key "form_type" in D:\xamp\htdocs\library project\html\connect.php on line 114
+[26-Mar-2025 08:11:53 Europe/Berlin] PHP Warning:  Undefined array key "form_type" in D:\xamp\htdocs\library project\html\connect.php on line 114
+[26-Mar-2025 08:12:06 Europe/Berlin] PHP Warning:  Undefined array key "form_type" in D:\xamp\htdocs\library project\html\connect.php on line 114
+[26-Mar-2025 08:12:09 Europe/Berlin] PHP Warning:  Undefined array key "form_type" in D:\xamp\htdocs\library project\html\connect.php on line 114
+[26-Mar-2025 08:15:53 Europe/Berlin] PHP Warning:  Undefined array key "HTTP_REFERER" in D:\xamp\htdocs\library project\html\connect.php on line 134
+[26-Mar-2025 08:15:54 Europe/Berlin] PHP Warning:  Undefined array key "HTTP_REFERER" in D:\xamp\htdocs\library project\html\connect.php on line 134
+[31-Mar-2025 07:07:01 Europe/Berlin] PHP Warning:  mysqli::__construct(): php_network_getaddresses: getaddrinfo for sql210.infinityfree.com failed: No such host is known.  in D:\xamp\htdocs\library project\html\LOGIN.php on line 18
+[31-Mar-2025 07:07:01 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for sql210.infinityfree.com failed: No such host is known.  in D:\xamp\htdocs\library project\html\LOGIN.php:18
+Stack trace:
+#0 D:\xamp\htdocs\library project\html\LOGIN.php(18): mysqli->__construct('sql210.infinity...', 'if0_38640300', Object(SensitiveParameterValue), 'if0_38640300_us...')
+#1 {main}
+  thrown in D:\xamp\htdocs\library project\html\LOGIN.php on line 18
+[31-Mar-2025 07:07:04 Europe/Berlin] PHP Warning:  mysqli::__construct(): php_network_getaddresses: getaddrinfo for sql210.infinityfree.com failed: No such host is known.  in D:\xamp\htdocs\library project\html\LOGIN.php on line 18
+[31-Mar-2025 07:07:04 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for sql210.infinityfree.com failed: No such host is known.  in D:\xamp\htdocs\library project\html\LOGIN.php:18
+Stack trace:
+#0 D:\xamp\htdocs\library project\html\LOGIN.php(18): mysqli->__construct('sql210.infinity...', 'if0_38640300', Object(SensitiveParameterValue), 'if0_38640300_us...')
+#1 {main}
+  thrown in D:\xamp\htdocs\library project\html\LOGIN.php on line 18
+[31-Mar-2025 07:07:05 Europe/Berlin] PHP Warning:  mysqli::__construct(): php_network_getaddresses: getaddrinfo for sql210.infinityfree.com failed: No such host is known.  in D:\xamp\htdocs\library project\html\LOGIN.php on line 18
+[31-Mar-2025 07:07:05 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for sql210.infinityfree.com failed: No such host is known.  in D:\xamp\htdocs\library project\html\LOGIN.php:18
+Stack trace:
+#0 D:\xamp\htdocs\library project\html\LOGIN.php(18): mysqli->__construct('sql210.infinity...', 'if0_38640300', Object(SensitiveParameterValue), 'if0_38640300_us...')
+#1 {main}
+  thrown in D:\xamp\htdocs\library project\html\LOGIN.php on line 18
+[31-Mar-2025 07:07:05 Europe/Berlin] PHP Warning:  mysqli::__construct(): php_network_getaddresses: getaddrinfo for sql210.infinityfree.com failed: No such host is known.  in D:\xamp\htdocs\library project\html\LOGIN.php on line 18
+[31-Mar-2025 07:07:05 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for sql210.infinityfree.com failed: No such host is known.  in D:\xamp\htdocs\library project\html\LOGIN.php:18
+Stack trace:
+#0 D:\xamp\htdocs\library project\html\LOGIN.php(18): mysqli->__construct('sql210.infinity...', 'if0_38640300', Object(SensitiveParameterValue), 'if0_38640300_us...')
+#1 {main}
+  thrown in D:\xamp\htdocs\library project\html\LOGIN.php on line 18
+[31-Mar-2025 07:07:05 Europe/Berlin] PHP Warning:  mysqli::__construct(): php_network_getaddresses: getaddrinfo for sql210.infinityfree.com failed: No such host is known.  in D:\xamp\htdocs\library project\html\LOGIN.php on line 18
+[31-Mar-2025 07:07:05 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for sql210.infinityfree.com failed: No such host is known.  in D:\xamp\htdocs\library project\html\LOGIN.php:18
+Stack trace:
+#0 D:\xamp\htdocs\library project\html\LOGIN.php(18): mysqli->__construct('sql210.infinity...', 'if0_38640300', Object(SensitiveParameterValue), 'if0_38640300_us...')
+#1 {main}
+  thrown in D:\xamp\htdocs\library project\html\LOGIN.php on line 18
+[11-Nov-2025 00:39:02 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown database 'users' in C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\LOGIN.php:18
+Stack trace:
+#0 C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\LOGIN.php(18): mysqli->__construct('localhost', 'root', '', 'users')
+#1 {main}
+  thrown in C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\LOGIN.php on line 18
+[11-Nov-2025 00:39:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown database 'users' in C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\LOGIN.php:18
+Stack trace:
+#0 C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\LOGIN.php(18): mysqli->__construct('localhost', 'root', '', 'users')
+#1 {main}
+  thrown in C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\LOGIN.php on line 18
+[11-Nov-2025 00:39:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown database 'users' in C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\LOGIN.php:18
+Stack trace:
+#0 C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\LOGIN.php(18): mysqli->__construct('localhost', 'root', '', 'users')
+#1 {main}
+  thrown in C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\LOGIN.php on line 18
+[11-Nov-2025 00:39:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown database 'users' in C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\LOGIN.php:18
+Stack trace:
+#0 C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\LOGIN.php(18): mysqli->__construct('localhost', 'root', '', 'users')
+#1 {main}
+  thrown in C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\LOGIN.php on line 18
+[11-Nov-2025 00:39:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown database 'users' in C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\LOGIN.php:18
+Stack trace:
+#0 C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\LOGIN.php(18): mysqli->__construct('localhost', 'root', '', 'users')
+#1 {main}
+  thrown in C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\LOGIN.php on line 18
+[06-Dec-2025 18:20:10 UTC] PHP Warning:  Undefined array key "username" in C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\admin.php on line 400
+[06-Dec-2025 18:20:11 UTC] PHP Warning:  Undefined array key "username" in C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\admin.php on line 400
+[06-Dec-2025 18:20:11 UTC] PHP Warning:  Undefined array key "username" in C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\admin.php on line 400
+[06-Dec-2025 18:20:11 UTC] PHP Warning:  Undefined array key "username" in C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\admin.php on line 400
+[06-Dec-2025 18:20:12 UTC] PHP Warning:  Undefined array key "username" in C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\admin.php on line 400
+[06-Dec-2025 18:20:12 UTC] PHP Warning:  Undefined array key "username" in C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\admin.php on line 400
+[06-Dec-2025 18:20:58 UTC] PHP Warning:  Undefined array key "username" in C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\admin.php on line 400
+[06-Dec-2025 18:20:59 UTC] PHP Warning:  Undefined array key "username" in C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\admin.php on line 400
+[06-Dec-2025 18:21:00 UTC] PHP Warning:  Undefined array key "username" in C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\admin.php on line 400
+[06-Dec-2025 18:21:00 UTC] PHP Warning:  Undefined array key "username" in C:\Users\Abdulelah\Desktop\Laragon\laragon\www\library project\html\admin.php on line 400

@@ -1,0 +1,204 @@
+body {
+    background-color: #222222;
+    color: #222222;
+    font-size: 1em;
+    font-family: "Open Sans", "Helvetica Neue", sans-serif;
+}
+.content-footer,
+.masthead-heading,
+.masthead-intro {
+  text-align: center;
+}
+.masthead {
+  padding: 6em 0;
+  background: #BDBDBD;
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-top: solid 1em #FFCF33;
+}
+.masthead-intro {
+    margin-bottom: 0.1em;
+    font-family: "Gentium Book Basic", Georgia, serif;
+    font-size: 2em;
+}
+.masthead-heading {
+    color: #424242;
+    margin-top: -0.2em;
+    font-family: "Open Sans", "Helvetica Neue", sans-serif;
+    font-weight: bold;
+    font-size: 6em;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+}
+.introduction-section,
+.location-section,
+.questions-section {
+    max-width: 38em;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 2em;
+}
+.introduction-section > p,
+.location-section > p,
+.questions-section,
+.content-footer > p {
+    font-weight: 300;
+    letter-spacing: 0.05em;
+}
+.questions-section > h2 {
+    font-family: "Gentium Book Basic", Georgia, serif;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin: 2em 0 1em 0;
+}
+section > h1 {
+    margin-top: 2em;
+}
+
+.content-footer,
+.masthead-heading,
+.masthead-intro {
+  text-align: center;
+}
+.masthead {
+  padding: 6em 0;
+  
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-top: solid 1em #FFCF33;
+}
+.masthead-intro {
+  margin-bottom: 0.1em;
+  font-family: "Gentium Book Basic", Georgia, serif;
+    font-size: 2em;
+}
+.masthead-heading {
+  margin-top: -0.2em;
+  font-family: "Open Sans", "Helvetica Neue", sans-serif;
+  font-weight: bold;
+  font-size: 5em;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+.introduction > p,
+.location > p,
+.content-footer > p {
+    /* Typography Declarations */
+    font-weight: 300;
+    letter-spacing: 0.05em;
+}
+h2 {
+    /* Typography Declarations */
+    font-family: "Gentium Book Basic", Georgia, serif;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+.introduction-section,
+.location-section,
+.questions-section {
+    max-width: 38em;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 2em;
+}
+.content-footer {
+  margin: 100px 0 ;
+  padding: 20px 0;
+  text-align: center;
+  text-decoration: none;
+  background: #555
+  ;
+  
+}
+.social > li {
+  display: inline-block;
+  margin: 0 5px;
+}
+a {
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+}
+@media only screen and (max-width: 500px) {
+    .masthead {
+        padding: 3em 0;
+    }
+    .masthead-heading {
+        font-size: 3em;
+    }
+    .content-footer {
+        padding: 2em 2.5em;
+  }
+}
+header {
+    display: flex;
+    align-items: center;
+    padding: 1em 1em;
+    background: #555;
+}
+
+#logo-container {
+    margin-right: 20px; 
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #FFF;
+}
+
+.header-text {
+    flex: 1; 
+    color: #FFF; 
+}
+
+header h1 {
+    color: #AAA;
+    font-size: 24px;
+}
+
+header span {
+    color: #CCC;
+    display: block; 
+}
+
+nav.container {
+    flex: 1;
+    display: flex;
+    justify-content: space-around; /* Adjusts spacing between nav links */
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0 15px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #FFDA44; /* Change color on hover */
+}
+
+.search-container {
+    position: relative;
+}
+
+.search-container input {
+    /* Make the search inputs match the site-wide translucent gray style */
+    font-family: 'Inconsolata', monospace;
+    width: 220px;
+    height: 44px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.12);
+    padding: 0 14px;
+    padding-left: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+    background: rgba(96,96,96,0.28);
+    color: #ffffff;
+    backdrop-filter: blur(6px);
+}
+.color{
+   color: #424242;
+}

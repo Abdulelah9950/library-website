@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/product.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/header.css">
+    <title>YIC Library - Java Essentials</title>
+</head>
+<body>
+
+<header>
+    <div id="logo-container">
+        <a href="guestindex.html"><img src="css/img/OkhX2O-j_400x400.jpg" alt="Library Logo" class="logo"></a>
+    </div>
+    <div class="header-text">
+        <h1>Yanbu Industrial College Library</h1>
+        <span>Your Resource for Learning and Development</span> 
+    </div>
+    <nav class="container gray highlightTextIn">
+        <a href="guestindex.html">HOME</a>
+        <a href="https://forms.office.com/pages/responsepage.aspx?id=o5CmdboGAEyL2B8KfgzSoOGNGNQRJOVOsBl5x_A2kqhUMDlaREFCRkFVREo1RDlLTjMxOVJYMTRGTi4u">Room Reservation</a>
+        <a href="BOOKS.HTML">BOOKS</a>
+        <a href="about.html">ABOUT</a>
+        <a href="contact.html">CONTACT</a>
+        <span id="welcome-message"></span>
+        <a href="LOGIN.php" id="login-link">LOGIN</a>
+        <a href="javascript:void(0);" id="logout-link" style="display:none;" onclick="logout()">LOGOUT</a>
+    </nav>
+    <div class="search-container">
+        <input type="search" placeholder="Search..." name="search">
+    </div>
+</header>
+
+<main class="page-wrapper">
+    <section class="product-wrapper">
+        <aside class="product-img-wrapper">
+            <img id="mainImage" src="css/img/java.jfif" alt="Java Essentials Book Cover">
+            <div class="thumbnails">
+                <img class="thumbnail" src="css/img/java.jfif" alt="Java Book Cover">
+            </div>
+        </aside>
+        <article style="color: black;" class="product-img-wrapper">
+            <div class="eyelid">Now Available</div>
+            <div class="product-heading">
+                <h3>Java Essentials</h3>
+            </div>
+            <div class="tags">Programming, Education, Technology</div>
+            <h5>Synopsis</h5>
+            <p>
+                "Java Essentials" is your ultimate guide to mastering the fundamentals of Java programming. From the basics of syntax to advanced concepts such as object-oriented programming, this book covers everything you need to become proficient in Java. Dive into hands-on examples and exercises designed to enhance your coding skills, and unlock the potential of the Java platform in building modern applications.
+                <br><br>
+                Author: John Doe
+                <br>
+                Published: 2023
+                <br>
+                ISBN: 978-1-234-56789-0
+            </p>
+            <div class="ticket-sales-container">
+                <div>
+                    <label for="ticket-quantity">Quantity:</label>
+                    <select id="ticket-quantity" name="ticket-quantity">
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                    </select>
+                </div>
+                <button class="btn" id="add-to-cart" data-available="true">Borrow</button>
+            </div>
+        </article>
+    </section>
+</main>
+
+<dialog>
+    <img width="200px" src="https://i.ibb.co/B2S9rkV/on-no.png" alt="Error">
+    <h3 id="error-message"></h3>
+    <button class="btn" autofocus>Close</button>
+</dialog>
+
+<footer class="content-footer">
+    <p>Connect with us:</p>
+    <ul class="social">
+        <li><a href="https://twitter.com/YICLibrary">Twitter</a></li>
+        <li><a href="https://www.facebook.com/YICLibrary">Facebook</a></li>
+        <li><a href="https://www.linkedin.com/school/yanbu-industrial-college/">LinkedIn</a></li>
+    </ul>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    // Check for logged-in user
+    const user = JSON.parse(localStorage.getItem('user'));
+    const welcomeMessage = document.getElementById('welcome-message');
+    const loginLink = document.getElementById('login-link');
+    const logoutLink = document.getElementById('logout-link');
+
+    if (user) {
+        // If user is logged in
+        welcomeMessage.innerText = `Hello, ${user.username}`; // Display greeting with username
+        loginLink.style.display = 'none'; // Hide login link
+        logoutLink.style.display = 'inline'; // Show logout link
+    } else {
+        welcomeMessage.innerText = ''; // Show nothing if no user
+    }
+
+    // Logout function
+    window.logout = () => {
+        localStorage.removeItem('user'); // Remove user information from localStorage
+        location.reload(); // Reload the page to reflect logout
+    };
+
+    // Handle borrowing with AJAX
+    const isAvailable = document.querySelector("#add-to-cart").dataset.available === "true";
+    const dialog = document.querySelector("dialog");
+    const showButton = document.querySelector("#add-to-cart");
+    const errorMessage = document.querySelector("#error-message");
+    const closeButton = document.querySelector("dialog button");
+
+    showButton.addEventListener("click", () => {
+        if (isAvailable) {
+            const quantity = document.getElementById("ticket-quantity").value;
+            const username = user.username; // Send the logged-in username
+
+            // Send AJAX request to borrow.php
+            fetch('borrow.php', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/x-www-form-urlencoded',
+                },
+                body: `username=${username}&quantity=${quantity}`
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    alert(data.message);
+                } else {
+                    alert(data.message);
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                dialog.showModal();
+                errorMessage.textContent = "An unexpected error occurred.";
+            });
+        } else {
+            dialog.showModal();
+            errorMessage.textContent = "Sorry! This book is currently unavailable for borrowing.";
+        }
+    });
+
+    // Close dialog on button click
+    closeButton.addEventListener("click", () => {
+        dialog.close();
+    });
+});
+
+// Thumbnail switching functionality
+document.querySelectorAll(".thumbnail").forEach((item) => {
+    item.addEventListener("click", function () {
+        document.querySelectorAll(".thumbnail").forEach((thumb) => {
+            thumb.classList.remove("active");
+        });
+        this.classList.add("active");
+        document.getElementById("mainImage").src = this.src;
+    });
+});
+</script>
+</body>
+</html>
